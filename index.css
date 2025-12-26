@@ -1,0 +1,32 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply antialiased;
+  }
+}
+
+@layer components {
+  .typing-dot {
+    @apply w-1.5 h-1.5 bg-slate-400 dark:bg-slate-500 rounded-full;
+  }
+}
+
+/* Custom bounce animation for typing indicator to be more subtle */
+@keyframes subtle-bounce {
+  0%, 100% {
+    transform: translateY(0);
+    opacity: 0.4;
+  }
+  50% {
+    transform: translateY(-4px);
+    opacity: 1;
+  }
+}
+
+.animate-subtle-bounce {
+  animation: subtle-bounce 1s infinite;
+}

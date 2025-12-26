@@ -1,0 +1,7 @@
+{
+  "name": "QuickAI",
+  "description": " Giaul Fast, smart, and helpful AI assistant with voice capability and Google search grounding.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
